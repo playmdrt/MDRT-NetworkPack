@@ -1,2 +1,23 @@
-# MDRT-NetworkPack
-Combined MDRTBuildings + MDRTCases resource pack for Minecraft Java 1.21.1–1.21.8
+# MDRT Network Pack
+
+Официальный объединённый ресурс-пак сети MDRT.
+
+## Состав
+
+- полный MDRTBuildings ResourcePack 1.1.0;
+- MDRTCases 1.0.0;
+- 89 сохранённых моделей зданий;
+- кастомные модели кейсов, ключей, осколков, наград и брони;
+- совместимость Minecraft Java 1.21.1–1.21.8.
+
+## Скачивание
+
+Скачивайте ZIP только из раздела Releases. Не распаковывайте его перед указанием в серверном конфиге.
+
+Файл: MDRT-NetworkPack-1.0.0.zip
+
+SHA-1: 73C9F0AE3F318EAE6712BEF08ABC12CAE7077E7A
+
+Размер: 1 582 400 байт.
+
+Исходный MDRTBuildings pack сохранён побайтно: 212 из 212 файлов assets присутствуют без изменений.
